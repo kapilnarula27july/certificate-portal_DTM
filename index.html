@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Certificate Generator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🎓 Download Your Certificate</h2>
+
+<input type="text" id="regno" placeholder="Enter Registration Number">
+<br>
+<button onclick="generateCert()">Generate Certificate</button>
+
+<div id="msg"></div>
+
+<div id="certificate">
+
+<div class="cert-left">
+
+<h1>CERTIFICATE OF ACHIEVEMENT</h1>
+
+<p>This certifies that</p>
+
+<div class="name" id="studentName"></div>
+
+<p>has successfully completed the 10-Day Workshop on</p>
+
+<div class="title" id="workshopTitle"></div>
+
+<br>
+
+<p class="issuer">
+Issued By<br>
+<b>Kapil Narula on Jan 31st 2026</b><br>
+Mentor | System Thinker
+</p>
+
+</div>
+
+<div class="cert-right">
+<img src="design-thinking.png">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
